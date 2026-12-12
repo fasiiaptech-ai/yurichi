@@ -1,12 +1,246 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My First Website</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameZone | Gaming Hub</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background: #090914;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        .navbar {
+            background: #111122;
+            border-bottom: 1px solid #292944;
+        }
+
+        .navbar-brand {
+            color: #a855f7 !important;
+            font-size: 27px;
+            font-weight: bold;
+        }
+
+        .nav-link {
+            color: white !important;
+        }
+
+        .hero {
+            padding: 100px 20px;
+            text-align: center;
+            background: radial-gradient(circle, #30205c, #090914 70%);
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            font-weight: bold;
+        }
+
+        .purple {
+            color: #b66cff;
+        }
+
+        .main-btn {
+            background: #9333ea;
+            color: white;
+            border: none;
+            padding: 13px 30px;
+            border-radius: 8px;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .main-btn:hover {
+            background: #7e22ce;
+            color: white;
+        }
+
+        .game-card {
+            background: #17172a;
+            border: 1px solid #30304c;
+            border-radius: 15px;
+            padding: 25px;
+            text-align: center;
+            transition: 0.3s;
+            height: 100%;
+        }
+
+        .game-card:hover {
+            transform: translateY(-8px);
+            border-color: #a855f7;
+            box-shadow: 0 5px 25px #9333ea44;
+        }
+
+        .game-icon {
+            font-size: 65px;
+            margin-bottom: 15px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            font-weight: bold;
+        }
+
+        .about {
+            background: #121225;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        footer {
+            background: #080810;
+            padding: 25px;
+            text-align: center;
+            color: #999;
+        }
+
+        #search {
+            background: #17172a;
+            color: white;
+            border: 1px solid #555;
+            padding: 12px;
+            border-radius: 8px;
+        }
+    </style>
 </head>
+
 <body>
 
-    <h1>Hello World!</h1>
-    <p>Welcome to my first website.</p>
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+        <a class="navbar-brand" href="#">GAMEZONE 🎮</a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#games">Games</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<section class="hero" id="home">
+    <div class="container">
+        <h1>ENTER THE <span class="purple">GAME WORLD</span></h1>
+        <p class="lead mt-3">
+            Discover games. Explore new worlds. Play your way.
+        </p>
+        <a href="#games" class="main-btn mt-3">Explore Games</a>
+    </div>
+</section>
+
+<section class="container py-5" id="games">
+
+    <h2 class="section-title">
+        POPULAR <span class="purple">GAMES</span>
+    </h2>
+
+    <div class="row justify-content-center mb-5">
+        <div class="col-md-6">
+            <input type="text" id="search"
+                class="form-control"
+                placeholder="Search your favourite game...">
+        </div>
+    </div>
+
+    <div class="row g-4" id="gameList">
+
+        <div class="col-md-6 col-lg-3 game-item">
+            <div class="game-card">
+                <div class="game-icon">⛏️</div>
+                <h4>Minecraft</h4>
+                <p>Build your own world and explore!</p>
+                <a href="https://www.minecraft.net/"
+                    target="_blank" class="main-btn">Explore</a>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3 game-item">
+            <div class="game-card">
+                <div class="game-icon">🎮</div>
+                <h4>Roblox</h4>
+                <p>Discover millions of fun experiences.</p>
+                <a href="https://www.roblox.com/"
+                    target="_blank" class="main-btn">Explore</a>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3 game-item">
+            <div class="game-card">
+                <div class="game-icon">🎯</div>
+                <h4>Valorant</h4>
+                <p>Enter the world of tactical competition.</p>
+                <a href="https://playvalorant.com/"
+                    target="_blank" class="main-btn">Explore</a>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3 game-item">
+            <div class="game-card">
+                <div class="game-icon">🏝️</div>
+                <h4>Fortnite</h4>
+                <p>Explore exciting battle experiences.</p>
+                <a href="https://www.fortnite.com/"
+                    target="_blank" class="main-btn">Explore</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="about" id="about">
+    <div class="container">
+        <h2>ABOUT <span class="purple">GAMEZONE</span></h2>
+        <p class="mt-3">
+            GameZone is a gaming hub made for gamers.
+            Explore popular games and discover your next adventure!
+        </p>
+    </div>
+</section>
+
+<section class="container py-5 text-center" id="contact">
+    <h2>CONTACT <span class="purple">US</span></h2>
+    <p class="mt-3">Have questions? Get in touch!</p>
+    <a href="mailto:example@email.com" class="main-btn">
+        Email Us
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 GameZone | Made for Gamers 🎮</p>
+</footer>
+
+<script>
+    const search = document.getElementById("search");
+    const games = document.querySelectorAll(".game-item");
+
+    search.addEventListener("input", function() {
+        const value = search.value.toLowerCase();
+
+        games.forEach(function(game) {
+            const name = game.innerText.toLowerCase();
+
+            game.style.display = name.includes(value)
+                ? "block"
+                : "none";
+        });
+    });
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
 </html>
